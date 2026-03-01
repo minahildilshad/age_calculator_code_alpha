@@ -1,0 +1,92 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #d6f6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* 3D floating animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 
+        0 15px 30px rgba(0,0,0,0.15),
+        inset 0 -5px 10px rgba(255,182,193,0.3);
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    color: #ff69b4;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(255,105,180,0.3);
+}
+
+.input-box input {
+    width: 90px;
+    padding: 12px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: 2px solid #ffb6c1;
+    outline: none;
+    text-align: center;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.input-box input:focus {
+    border-color: #87cefa;
+}
+
+button {
+    padding: 12px 25px;
+    margin-top: 20px;
+    font-size: 16px;
+    background: linear-gradient(145deg, #ff9ecf, #ff69b4);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 8px 15px rgba(255,105,180,0.4);
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 20px rgba(255,105,180,0.6);
+}
+
+#result {
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #6a5acd;
+}
+
+.container::before {
+    content: "💖 ✨ 💎";
+    position: absolute;
+    top: -25px;
+    left: 20px;
+    font-size: 28px;
+    text-shadow: 2px 4px 6px rgba(0,0,0,0.2);
+}
+
+.container::after {
+    content: "🧁 💗 ⭐";
+    position: absolute;
+    bottom: -25px;
+    right: 20px;
+    font-size: 28px;
+    text-shadow: 2px 4px 6px rgba(0,0,0,0.2);
+}
